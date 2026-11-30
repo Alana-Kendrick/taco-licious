@@ -9,11 +9,7 @@ A point of sale application for TACO-licious, a custom taco shop, to automate th
 
 ## Class Diagram
 
-<!-- OPTIONAL. Only when the project asks for one (Capstone 2 onward). Export the diagram as a PNG into the
-     images folder and keep the line below. If your project has no class diagram, delete this whole section,
-     heading included. -->
-
-![Class Diagram](images/class-diagram.png)
+![Class Diagram](images/taco-class-diagram.drawio.png)
 
 ## Features
 
