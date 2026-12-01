@@ -11,6 +11,14 @@ public class Drink implements MenuItem {
         this.size = size;
     }
 
+    public String getFlavor() {
+        return flavor;
+    }
+
+    public String getSize() {
+        return size;
+    }
+
     @Override
     public BigDecimal getPrice() {
         if (size.equalsIgnoreCase("small")) {
@@ -26,6 +34,6 @@ public class Drink implements MenuItem {
 
     @Override
     public String toString() {
-        return String.format("%15s | %15s", flavor, size);
+        return String.format("Flavor:%15s | Size:%15s", flavor, size);
     }
 }

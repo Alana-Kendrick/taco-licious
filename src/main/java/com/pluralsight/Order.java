@@ -16,6 +16,15 @@ public class Order {
 
     @Override
     public String toString() {
+        System.out.println("Drinks");
+        System.out.println("========================");
+        for (MenuItem item : items) {
+            if (item instanceof Drink) {
+                return(item.toString());
+            }
+        }
+
+
         return "";
     }
 }
