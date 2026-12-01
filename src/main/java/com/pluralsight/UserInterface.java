@@ -28,5 +28,6 @@ public abstract class UserInterface {
 
     public void displayOrderScreen() {
         System.out.println("testing testing 123");
+        // Start by displaying items currently in order
     }
 }
