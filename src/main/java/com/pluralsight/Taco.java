@@ -1,4 +1,11 @@
 package com.pluralsight;
 
-public class Taco {
+import java.math.BigDecimal;
+
+public class Taco implements MenuItem {
+
+    @Override
+    public BigDecimal getPrice() {
+        return null;
+    }
 }

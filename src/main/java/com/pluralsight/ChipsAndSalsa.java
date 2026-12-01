@@ -1,4 +1,11 @@
 package com.pluralsight;
 
-public class ChipsAndSalsa {
+import java.math.BigDecimal;
+
+public class ChipsAndSalsa implements MenuItem {
+
+    @Override
+    public BigDecimal getPrice() {
+        return null;
+    }
 }
