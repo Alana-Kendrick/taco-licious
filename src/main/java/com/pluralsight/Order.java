@@ -24,6 +24,13 @@ public class Order {
             }
         }
 
+        System.out.println("Chips & Salsa");
+        System.out.println("========================");
+        for (MenuItem item : items) {
+            if (item instanceof ChipsAndSalsa) {
+                return(item.toString());
+            }
+        }
 
         return "";
     }

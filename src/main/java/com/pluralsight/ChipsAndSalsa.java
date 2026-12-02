@@ -17,4 +17,11 @@ public class ChipsAndSalsa implements MenuItem {
     public BigDecimal getPrice() {
         return new BigDecimal("1.50");
     }
+
+    @Override
+    public String toString() {
+        return "ChipsAndSalsa{" +
+                "salsaType='" + salsaType + '\'' +
+                '}';
+    }
 }
