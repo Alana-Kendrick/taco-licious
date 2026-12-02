@@ -3,11 +3,8 @@ package com.pluralsight;
 import java.math.BigDecimal;
 
 public class Cheese extends PremiumTopping {
-    private String size;
-
     public Cheese(String name, boolean extra, String size) {
         super(name, extra);
-        this.size = size;
     }
 
     @Override
