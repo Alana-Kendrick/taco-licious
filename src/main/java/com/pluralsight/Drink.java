@@ -24,9 +24,9 @@ public class Drink implements MenuItem {
         if (size.equalsIgnoreCase("small")) {
             return new BigDecimal("2.00");
         } else if (size.equalsIgnoreCase("medium")) {
-            return BigDecimal.valueOf(2.50);
+            return new BigDecimal("2.50");
         } else if (size.equalsIgnoreCase("large")) {
-            return BigDecimal.valueOf(3.00);
+            return new BigDecimal("3.00");
         } else {
             return null;
         }
