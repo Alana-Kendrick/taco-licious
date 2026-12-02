@@ -7,7 +7,7 @@ public class Order {
     private List<MenuItem> items;
 
     public Order() {
-        items = new ArrayList<MenuItem>();
+        items = new ArrayList<>();
     }
 
     public void addItem(MenuItem item) {
