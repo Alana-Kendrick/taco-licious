@@ -19,8 +19,9 @@ public class Order {
         BigDecimal total = BigDecimal.ZERO;
 
         for (MenuItem item : items) {
-            total.add(item.getPrice());
+            total = total.add(item.getPrice());
         }
+
         return total;
     }
 
