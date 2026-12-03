@@ -2,15 +2,15 @@ package com.pluralsight;
 
 import java.util.Scanner;
 
-public abstract class UserInterface {
-    private static Order order;
+public class UserInterface {
+    private Order order;
+    private Scanner scanner;
 
-    public static void main(String[] args) {
-        displayHomeScreen();
+    public UserInterface() {
+        scanner = new Scanner(System.in);
     }
 
-    public static void displayHomeScreen() {
-        Scanner scanner = new Scanner(System.in);
+    public void displayHomeScreen() {
         int input;
 
         do {
@@ -21,7 +21,7 @@ public abstract class UserInterface {
 
             if (input == 1) {
                 order = new Order();
-                displayOrderScreen(scanner);
+                displayOrderScreen();
             } else if (input == 0) {
                 System.out.println("Thank you for visiting TACO-licious!");
             } else {
@@ -30,7 +30,7 @@ public abstract class UserInterface {
         } while(input != 0);
     }
 
-    public static void displayOrderScreen(Scanner scanner) {
+    public void displayOrderScreen() {
         int input;
 
         do {
@@ -50,23 +50,38 @@ public abstract class UserInterface {
             scanner.nextLine();
 
             switch(input) {
-                case 1:
-                    System.out.print("Select your shell: ");
-                    String shell = scanner.nextLine();
-                    System.out.println("Taco size: ");
-                    String tacoSize = scanner.nextLine();
-                    System.out.println("Would you like to add toppings?");
-                    System.out.println("1) Add Meat");
-                    break;
-                case 2:
-                    System.out.print("Drink flavor: ");
-                    String flavor = scanner.nextLine();
-                    System.out.print("Drink size: ");
-                    String drinkSize = scanner.nextLine();
-                    order.addItem(new Drink(flavor, drinkSize));
-                    break;
+                case 1 -> addTaco();
+                case 2 -> addDrink();
+                case 3 -> addChipsAndSalsa();
+                case 4 -> checkout();
             }
         } while (input != 0 && input != 4);
 
+    }
+
+    public void addTaco() {
+        System.out.print("Select your shell: ");
+        String shell = scanner.nextLine();
+        System.out.println("Taco size: ");
+        String tacoSize = scanner.nextLine();
+        System.out.println("Would you like to add toppings?");
+        System.out.println("1) Add Meat");
+    }
+
+    public void addDrink() {
+        System.out.print("Drink flavor: ");
+        String flavor = scanner.nextLine();
+        System.out.print("Drink size: ");
+        String drinkSize = scanner.nextLine();
+        order.addItem(new Drink(flavor, drinkSize));
+    }
+
+    public void addChipsAndSalsa() {
+        System.out.print("Salsa type: ");
+        order.addItem(new ChipsAndSalsa(scanner.nextLine()));
+    }
+
+    public void checkout() {
+        System.out.println(order);
     }
 }
