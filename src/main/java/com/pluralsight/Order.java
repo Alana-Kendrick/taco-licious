@@ -24,6 +24,10 @@ public class Order {
         return total;
     }
 
+    public boolean isEmpty() {
+        return items.isEmpty();
+    }
+
     @Override
     public String toString() {
         System.out.println("Tacos");
