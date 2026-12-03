@@ -16,19 +16,27 @@ public class Order {
 
     @Override
     public String toString() {
+        System.out.println("Tacos");
+        System.out.println("==========================");
+        for (MenuItem item : items) {
+            if (item instanceof Taco) {
+                System.out.println(item);
+            }
+        }
+
         System.out.println("Drinks");
-        System.out.println("========================");
+        System.out.println("==========================");
         for (MenuItem item : items) {
             if (item instanceof Drink) {
-                return(item.toString());
+                System.out.println(item);
             }
         }
 
         System.out.println("Chips & Salsa");
-        System.out.println("========================");
+        System.out.println("==========================");
         for (MenuItem item : items) {
             if (item instanceof ChipsAndSalsa) {
-                return(item.toString());
+                System.out.println(item);
             }
         }
 
