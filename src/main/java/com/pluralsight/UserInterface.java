@@ -1,6 +1,5 @@
 package com.pluralsight;
 
-import java.math.BigDecimal;
 import java.util.Scanner;
 
 public class UserInterface {
