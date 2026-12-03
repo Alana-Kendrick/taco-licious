@@ -28,13 +28,13 @@ public abstract class UserInterface {
                 System.out.println("Invalid input. Please enter a number.");
             }
         } while(input != 0);
-
     }
 
     public static void displayOrderScreen(Scanner scanner) {
         int input;
 
         do {
+            System.out.println(" ");
             System.out.println("My order");
             System.out.println("==========================");
             System.out.println(order);
@@ -45,18 +45,25 @@ public abstract class UserInterface {
             System.out.println("3) Add Chips & Salsa");
             System.out.println("4) Checkout");
             System.out.println("0) Cancel Order");
+            System.out.println(" ");
             input = scanner.nextInt();
+            scanner.nextLine();
 
             switch(input) {
                 case 1:
+                    System.out.print("Select your shell: ");
+                    String shell = scanner.nextLine();
+                    System.out.println("Taco size: ");
+                    String tacoSize = scanner.nextLine();
+                    System.out.println("Would you like to add toppings?");
+                    System.out.println("1) Add Meat");
                     break;
                 case 2:
                     System.out.print("Drink flavor: ");
                     String flavor = scanner.nextLine();
-                    scanner.nextLine();
                     System.out.print("Drink size: ");
-                    String size = scanner.nextLine();
-                    order.addItem(new Drink(flavor, size));
+                    String drinkSize = scanner.nextLine();
+                    order.addItem(new Drink(flavor, drinkSize));
                     break;
             }
         } while (input != 0 && input != 4);
