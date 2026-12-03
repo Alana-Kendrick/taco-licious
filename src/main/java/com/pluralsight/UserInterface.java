@@ -1,5 +1,6 @@
 package com.pluralsight;
 
+import java.math.BigDecimal;
 import java.util.Scanner;
 
 public class UserInterface {
@@ -54,6 +55,7 @@ public class UserInterface {
                 case 2 -> addDrink();
                 case 3 -> addChipsAndSalsa();
                 case 4 -> checkout();
+                case 0 -> System.out.println("Order Canceled.");
             }
         } while (input != 0 && input != 4);
 
@@ -62,10 +64,43 @@ public class UserInterface {
     public void addTaco() {
         System.out.print("Select your shell: ");
         String shell = scanner.nextLine();
-        System.out.println("Taco size: ");
+        System.out.print("Taco size: ");
         String tacoSize = scanner.nextLine();
-        System.out.println("Would you like to add toppings?");
-        System.out.println("1) Add Meat");
+        Taco taco = new Taco(shell, tacoSize);
+        int input;
+
+        do {
+            System.out.println("Add toppings: ");
+            System.out.println("1) Add Meat");
+            System.out.println("2) Add Cheese");
+            System.out.println("3) Add Regular Topping");
+            System.out.println("4) Add Sauce");
+            System.out.println("0) Done adding toppings");
+            input = scanner.nextInt();
+            scanner.nextLine();
+
+            switch(input) {
+                case 1:
+                    System.out.print("What kind of meat? ");
+                    String meatName = scanner.nextLine();
+                    System.out.print("Extra? ");
+                    boolean extraMeat = scanner.nextBoolean();
+                    taco.addTopping(new Meat(meatName, extraMeat, tacoSize));
+                    break;
+                case 2:
+                    System.out.print("What kind of cheese? ");
+                    String cheeseName = scanner.nextLine();
+                    System.out.print("Extra? ");
+                    boolean extraCheese = scanner.nextBoolean();
+                    taco.addTopping(new Cheese(cheeseName, extraCheese, tacoSize));
+                    break;
+                case 3:
+            }
+        } while (input != 0);
+
+        System.out.print("Would you like the taco/burrito covered in salsa and queso? ");
+        taco.setCovered(scanner.nextBoolean());
+        order.addItem(taco);
     }
 
     public void addDrink() {
@@ -83,5 +118,6 @@ public class UserInterface {
 
     public void checkout() {
         System.out.println(order);
+        System.out.printf("Total Price: ");
     }
 }
