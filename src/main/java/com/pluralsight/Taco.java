@@ -10,11 +10,14 @@ public class Taco implements MenuItem {
     private List<Topping> toppings;
     private boolean covered;
 
-    public Taco(String shell, String size, boolean covered) {
+    public Taco(String shell, String size) {
         this.shell = shell;
         this.size = size;
-        this.covered = covered;
         toppings = new ArrayList<>();
+    }
+
+    public void setCovered(boolean covered) {
+        this.covered = covered;
     }
 
     public void addTopping(Topping topping) {
