@@ -25,6 +25,14 @@ public class Taco implements MenuItem {
     public BigDecimal getPrice() {
         BigDecimal total = BigDecimal.ZERO;
 
+        if (size.equalsIgnoreCase("single")) {
+            total = total.add(new BigDecimal("3.50"));
+        } else if (size.equalsIgnoreCase("3-taco")) {
+            total = total.add(new BigDecimal("9.00"));
+        } else if (size.equalsIgnoreCase("burrito")) {
+            total = total.add(new BigDecimal("8.50"));
+        }
+
         for (Topping topping : toppings) {
             total = total.add(topping.getPrice(size));
         }
