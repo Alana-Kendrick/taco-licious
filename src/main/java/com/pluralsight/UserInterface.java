@@ -59,6 +59,7 @@ public class UserInterface {
                         System.out.println("Error: cannot check out empty order!");
                     } else {
                         checkout();
+                        input = 0;
                     }
                 }
                 case 0 -> System.out.println("Order Canceled.");
