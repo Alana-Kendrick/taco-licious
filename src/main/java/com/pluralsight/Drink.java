@@ -34,6 +34,6 @@ public class Drink implements MenuItem {
 
     @Override
     public String toString() {
-        return String.format("Flavor:%15s | Size:%15s", flavor, size);
+        return String.format("Flavor:%15s | Size:%15s%n", flavor, size);
     }
 }

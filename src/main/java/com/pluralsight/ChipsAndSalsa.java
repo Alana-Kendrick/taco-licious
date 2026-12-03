@@ -20,8 +20,6 @@ public class ChipsAndSalsa implements MenuItem {
 
     @Override
     public String toString() {
-        return "ChipsAndSalsa{" +
-                "salsaType='" + salsaType + '\'' +
-                '}';
+        return String.format("Salsa Type:%15s%n", salsaType);
     }
 }
