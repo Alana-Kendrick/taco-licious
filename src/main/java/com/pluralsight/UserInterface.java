@@ -81,20 +81,27 @@ public class UserInterface {
 
             switch(input) {
                 case 1:
-                    System.out.print("What kind of meat? ");
+                    System.out.print("What kind of meat would you like? ");
                     String meatName = scanner.nextLine();
                     System.out.print("Extra? ");
                     boolean extraMeat = scanner.nextBoolean();
                     taco.addTopping(new Meat(meatName, extraMeat, tacoSize));
                     break;
                 case 2:
-                    System.out.print("What kind of cheese? ");
+                    System.out.print("What kind of cheese would you like? ");
                     String cheeseName = scanner.nextLine();
                     System.out.print("Extra? ");
                     boolean extraCheese = scanner.nextBoolean();
                     taco.addTopping(new Cheese(cheeseName, extraCheese, tacoSize));
                     break;
                 case 3:
+                    System.out.print("What topping would you like to add? ");
+                    taco.addTopping(new RegularTopping(scanner.nextLine()));
+                    break;
+                case 4:
+                    System.out.print("What sauce would you like to add? ");
+                    taco.addTopping(new Sauce(scanner.nextLine()));
+                    break;
             }
         } while (input != 0);
 
@@ -118,6 +125,14 @@ public class UserInterface {
 
     public void checkout() {
         System.out.println(order);
-        System.out.printf("Total Price: ");
+        System.out.printf("Total Price: %.2f", order.getTotal());
+        System.out.println(" ");
+        System.out.println("1) Confirm");
+        System.out.println("0) Cancel");
+
+        if (1 == scanner.nextInt()) {
+            // call receipt writer here
+            System.out.println("Checkout complete!");
+        }
     }
 }
