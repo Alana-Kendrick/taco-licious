@@ -54,10 +54,16 @@ public class UserInterface {
                 case 1 -> addTaco();
                 case 2 -> addDrink();
                 case 3 -> addChipsAndSalsa();
-                case 4 -> checkout();
+                case 4 -> {
+                    if (order.isEmpty()) {
+                        System.out.println("Error: cannot check out empty order!");
+                    } else {
+                        checkout();
+                    }
+                }
                 case 0 -> System.out.println("Order Canceled.");
             }
-        } while (input != 0 && input != 4);
+        } while (input != 0);
 
     }
 
