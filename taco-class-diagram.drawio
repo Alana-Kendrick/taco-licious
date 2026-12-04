@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="MI2OmhGneBr_AZDcLhTI">
-    <mxGraphModel dx="618" dy="1349" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1070" dy="1531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -33,7 +33,7 @@
         <mxCell id="9YqNal7lkFufdNPTLTjq-29" parent="9YqNal7lkFufdNPTLTjq-27" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="195" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="9YqNal7lkFufdNPTLTjq-30" parent="9YqNal7lkFufdNPTLTjq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Order()&lt;div&gt;+ addItem(item: MenuItem): void&lt;div&gt;+ getTotal(): BigDecimal&lt;br&gt;&lt;div&gt;+ isEmpty(): boolean&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="9YqNal7lkFufdNPTLTjq-30" parent="9YqNal7lkFufdNPTLTjq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Order()&lt;div&gt;+ addItem(item: MenuItem): void&lt;div&gt;+ getTotal(): BigDecimal&lt;br&gt;&lt;div&gt;+ isEmpty(): boolean&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;+ receiptString(): String&lt;/div&gt;" vertex="1">
           <mxGeometry height="78.5" width="195" y="58" as="geometry" />
         </mxCell>
         <mxCell id="9YqNal7lkFufdNPTLTjq-32" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Drink" vertex="1">
@@ -69,7 +69,7 @@
         <mxCell id="QgAedn3kVrLg5sY69eem-5" parent="QgAedn3kVrLg5sY69eem-3" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=none;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="160" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="QgAedn3kVrLg5sY69eem-6" parent="QgAedn3kVrLg5sY69eem-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Meat(name: String, extra: boolean)&lt;div&gt;+ getPrice(size: string, extra: boolean): BigDecimal&lt;/div&gt;" vertex="1">
+        <mxCell id="QgAedn3kVrLg5sY69eem-6" parent="QgAedn3kVrLg5sY69eem-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Meat(name: String, extra: boolean)&lt;div&gt;+ getPrice(size: string): BigDecimal&lt;/div&gt;" vertex="1">
           <mxGeometry height="78" width="160" y="34" as="geometry" />
         </mxCell>
         <mxCell id="QgAedn3kVrLg5sY69eem-10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="RegularTopping" vertex="1">
@@ -87,7 +87,7 @@
         <mxCell id="QgAedn3kVrLg5sY69eem-16" parent="QgAedn3kVrLg5sY69eem-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=none;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="160" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="QgAedn3kVrLg5sY69eem-17" parent="QgAedn3kVrLg5sY69eem-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Cheese(name: String, extra: boolean)&lt;div&gt;+ getPrice(size: string, extra: boolean): BigDecimal&lt;/div&gt;" vertex="1">
+        <mxCell id="QgAedn3kVrLg5sY69eem-17" parent="QgAedn3kVrLg5sY69eem-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Cheese(name: String, extra: boolean)&lt;div&gt;+ getPrice(size: string): BigDecimal&lt;/div&gt;" vertex="1">
           <mxGeometry height="78" width="160" y="34" as="geometry" />
         </mxCell>
         <mxCell id="QgAedn3kVrLg5sY69eem-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Sauce" vertex="1">
@@ -126,7 +126,7 @@
         <mxCell id="QgAedn3kVrLg5sY69eem-34" parent="QgAedn3kVrLg5sY69eem-32" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="160" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="QgAedn3kVrLg5sY69eem-35" parent="QgAedn3kVrLg5sY69eem-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Topping(name: String)&lt;/div&gt;&lt;div&gt;+ getPrice(abstract): BigDecimal&lt;/div&gt;" vertex="1">
+        <mxCell id="QgAedn3kVrLg5sY69eem-35" parent="QgAedn3kVrLg5sY69eem-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Topping(name: String)&lt;/div&gt;&lt;div&gt;+ getPrice(size: String): BigDecimal&lt;/div&gt;" vertex="1">
           <mxGeometry height="52" width="160" y="68" as="geometry" />
         </mxCell>
         <mxCell id="QgAedn3kVrLg5sY69eem-37" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PremiumTopping" vertex="1">
@@ -147,12 +147,12 @@
             <mxPoint x="265" y="536" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="QgAedn3kVrLg5sY69eem-42" edge="1" parent="1" style="endArrow=none;startArrow=block;endFill=0;startFill=0;endSize=8;html=1;labelBackgroundColor=none;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;" target="QgAedn3kVrLg5sY69eem-10" value="">
-          <mxGeometry relative="1" width="160" x="0.021" as="geometry">
+        <mxCell id="QgAedn3kVrLg5sY69eem-42" edge="1" parent="1" source="QgAedn3kVrLg5sY69eem-35" style="endArrow=none;startArrow=block;endFill=0;startFill=0;endSize=8;html=1;labelBackgroundColor=none;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;exitX=1.013;exitY=0.058;exitDx=0;exitDy=0;exitPerimeter=0;" target="QgAedn3kVrLg5sY69eem-10" value="">
+          <mxGeometry relative="1" width="160" x="-0.0103" as="geometry">
             <Array as="points">
               <mxPoint x="505" y="536" />
             </Array>
-            <mxPoint x="420" y="536" as="sourcePoint" />
+            <mxPoint x="430" y="536" as="sourcePoint" />
             <mxPoint x="600" y="536" as="targetPoint" />
           </mxGeometry>
         </mxCell>
