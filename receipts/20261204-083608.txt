@@ -1,0 +1,1 @@
+Shell:           corn | Size:         3-taco | Covered:           true | Toppings: carne asada cheddar onions tomatoes 18.50
