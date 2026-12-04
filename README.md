@@ -4,8 +4,9 @@ A point of sale application for TACO-licious, a custom taco shop, to automate th
 
 ## Description of the Project
 
-<!-- Three to five sentences. What the application does, who uses it, what problem it solves.
-     Write it for someone who has never seen the workbook: a recruiter, a classmate, you in six months. -->
+The TACO-licious POS application was created in order to streamline the restaurant's order handling and recordkeeping 
+flow to keep up with its growth and expansion. The app allows the employees to take orders and keep track of them without
+having to take the extra time to calculate totals, keep track of order details, and write & save receipts.
 
 ## Class Diagram
 
@@ -13,27 +14,20 @@ A point of sale application for TACO-licious, a custom taco shop, to automate th
 
 ## Features
 
-<!-- One bullet per thing the app can do, in the order of your menu. Mark bonuses.
-     For an API (Capstone 3), one line per endpoint instead: method, path, what it does.
-     Be honest: list what works. If something is half done, say so under Future Work instead.
-     Example:
-     - Shows every product in the store
-     - Searches products by name (bonus) -->
-
--
--
--
+- Shows the home screen with its 2 options (start order or exit program)
+- Shows the order screen with options to add items, checkout, or cancel the order
+- User can add any number of menu items to order, and any number of toppings to a taco
+- User can choose to have taco covered
+- An empty order cannot check out
 
 ## User Stories
 
-<!-- The stories you worked from, one per bullet, in the format you learned in Workbook 3b:
-     As a [type of user], I want [some goal] so that [some reason].
-     Same text as the cards on your GitHub project board. -->
-
-- As a ..., I want ..., so that ...
+- 
 - As a ..., I want ..., so that ...
 
 ## Setup
+
+Project does not require starter files.
 
 ### Prerequisites
 
@@ -45,25 +39,17 @@ A point of sale application for TACO-licious, a custom taco shop, to automate th
 1. Clone this repository, or download it as a zip and unzip it.
 2. In IntelliJ: File > Open, pick the project folder (the one that holds `pom.xml`), press Open.
 3. Wait for IntelliJ to finish indexing (progress bar at the bottom).
-4. Open `src/main/java/com/pluralsight/YourMainClassName.java`. <!-- replace YourMainClassName with the class that has main -->
-5. Right-click inside the file and choose Run 'YourMainClassName.main()'.
+4. Open `src/main/java/com/pluralsight/Application.java`. <!-- replace YourMainClassName with the class that has main -->
+5. Right-click inside the file and choose Run 'Application.main()'.
 
 ### Data and configuration
 
-<!-- OPTIONAL. Anything the program needs that is not code: data files and where they must sit, files the
-     program creates, a database script to run first, a settings file to edit (connection, port).
-     If there is nothing, delete this subsection, heading included.
-     Example:
-     - `inventory.csv` sits at the project root, next to `pom.xml`. The program reads it at start.
-     - `logs.txt` is created by the program at the project root on the first run. -->
-
--
+- There is a folder in the root directory called 'receipts'. This is where the receipt is stored after each checkout.
 
 ## Technologies Used
 
 - Java 17
 - IntelliJ IDEA
-<!-- Add anything else you used: a library, Maven plugins, an external tool. For a console app this list is short. That is fine. -->
 
 ## Demo
 
@@ -86,36 +72,41 @@ A point of sale application for TACO-licious, a custom taco shop, to automate th
 
 ## A piece of code I am proud of
 
-<!-- Paste one short block of your own code (5 to 15 lines) between the three backticks, then write two
-     or three sentences: what it does and why you chose to write it that way. This is what you show on
-     demo day and what you talk about in an interview. -->
-
 ```java
+ public void saveReceipt(Order order) {
+        DateTimeFormatter dateFormat = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss");
+        String dateString = LocalDateTime.now().format(dateFormat);
+        String path = "./receipts/" + dateString + ".txt";
+
+        try {
+            BufferedWriter writer = new BufferedWriter(new FileWriter(path));
+            writer.write(order.receiptString());
+            writer.write(String.valueOf(order.getTotal()));
+
+            writer.close();
+        } catch (IOException e) {
+            System.out.println("Something went wrong!");
+        }
+    }
 
 ```
+I am proud of this code because it was a complex challenge that 
 
 ## Future Work
 
-<!-- What you would add or fix next, one bullet each. Unfinished bonuses belong here. -->
-
--
--
+- I forgot to include the prices in the order display
+- I want to make the project more visually appealing
 
 ## Resources
 
-<!-- What helped you: the workbook, the week's hub pages, a tutorial, a documentation page. Real links. -->
-
 - Java YearUp Fall 2026 hub: <https://raymaroun.github.io/yearup-java-fall2026/>
--
+- The Oracle Java Documentation: <https://docs.oracle.com/javase/tutorial/index.html>
+- Instructor's GitHub examples: <https://github.com/RayMaroun/yearup-fall-section-8-2026>
 
 ## Author
 
-<!-- Your name and, if you like, your GitHub profile link. For a team workshop, one line per person with what each one built. -->
-
-- **Your Name**
-
+- **Alana Kendrick**
+- https://github.com/Alana-Kendrick
 ## Thanks
 
-<!-- Optional. The people who helped: the instructor, a classmate who debugged with you, a mentor. -->
-
-- Thank you to ... for ...
+- Thank you to Raymond for the guidance and resources!
