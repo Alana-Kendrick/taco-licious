@@ -94,7 +94,8 @@ Project does not require starter files.
     }
 
 ```
-I am proud of this code because it was a complex challenge that 
+I am proud of this code because it was a complex challenge that encouraged me to think deeply. I had to take it step by step in order to format the receipt properly, and
+to have it written into the correct folder.
 
 ## Future Work
 
