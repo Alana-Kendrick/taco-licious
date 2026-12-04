@@ -6,6 +6,10 @@ import java.io.IOException;
 import java.time.LocalDateTime;
 
 public class ReceiptWriter {
+    public ReceiptWriter() {
+
+    }
+
     public void saveReceipt(Order order) {
         String path = "taco.licious/receipts/";
         LocalDateTime today = LocalDateTime.now();
