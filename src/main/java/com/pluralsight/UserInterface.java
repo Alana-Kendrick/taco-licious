@@ -119,6 +119,8 @@ public class UserInterface {
                     System.out.print("What sauce would you like to add? ");
                     taco.addTopping(new Sauce(scanner.nextLine()));
                     break;
+                case 0:
+                    continue;
                 default:
                     System.out.println("Input error. Please try again!");
             }
