@@ -13,10 +13,10 @@ public class ReceiptWriter {
 
     public void saveReceipt(Order order) {
         DateTimeFormatter dateFormat = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss");
-        String dateString = String.valueOf(LocalDateTime.now());
-        LocalDateTime today = LocalDateTime.parse(dateString,(dateFormat));
-        String path = "./receipts/" + String.valueOf(today) + ".txt";
+        String dateString = LocalDateTime.now().format(dateFormat);
+        String path = "./receipts/" + dateString + ".txt";
 
+        System.out.println(path);
 
         try {
             BufferedWriter writer = new BufferedWriter(new FileWriter(path));
