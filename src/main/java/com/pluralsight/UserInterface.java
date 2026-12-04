@@ -18,6 +18,7 @@ public class UserInterface {
             System.out.println("1) New Order");
             System.out.println("0) Exit");
             input = scanner.nextInt();
+            scanner.nextLine();
 
             if (input == 1) {
                 order = new Order();
@@ -34,18 +35,18 @@ public class UserInterface {
         int input;
 
         do {
-            System.out.println(" ");
+            System.out.printf("%n");
             System.out.println("My order");
             System.out.println("==========================");
             System.out.println(order);
-            System.out.println(" ");
+            System.out.printf("%n");
             System.out.println("Please enter a number to select an option:");
             System.out.println("1) Add Taco");
             System.out.println("2) Add Drink");
             System.out.println("3) Add Chips & Salsa");
             System.out.println("4) Checkout");
             System.out.println("0) Cancel Order");
-            System.out.println(" ");
+            System.out.printf("%n");
             input = scanner.nextInt();
             scanner.nextLine();
 
@@ -76,6 +77,7 @@ public class UserInterface {
         int input;
 
         do {
+            System.out.printf("%n");
             System.out.println("Add toppings: ");
             System.out.println("1) Add Meat");
             System.out.println("2) Add Cheese");
@@ -132,13 +134,14 @@ public class UserInterface {
     public void checkout() {
         System.out.println(order);
         System.out.printf("Total Price: %.2f", order.getTotal());
-        System.out.println(" ");
+        System.out.printf("%n");
         System.out.println("1) Confirm");
         System.out.println("0) Cancel");
 
         if (1 == scanner.nextInt()) {
             // call receipt writer here
             System.out.println("Checkout complete!");
+            System.out.println(" ");
         }
     }
 }
