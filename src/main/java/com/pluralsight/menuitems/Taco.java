@@ -47,11 +47,12 @@ public class Taco implements MenuItem {
 
     @Override
     public String toString() {
-        return "Taco{" +
-                "shell='" + shell + '\'' +
-                ", size='" + size + '\'' +
-                ", toppings=" + toppings +
-                ", covered=" + covered +
-                '}';
+        StringBuilder one = new StringBuilder(String.format("Shell:%15s | Size:%15s | Covered:%15s | Toppings: ", shell, size, covered));
+        for (Topping topping : toppings) {
+            one.append(topping.toString());
+            one.append(" ");
+        }
+
+        return String.valueOf(one);
     }
 }
