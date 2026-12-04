@@ -1,5 +1,13 @@
 package com.pluralsight;
 
+import com.pluralsight.menuitems.ChipsAndSalsa;
+import com.pluralsight.menuitems.Drink;
+import com.pluralsight.menuitems.Taco;
+import com.pluralsight.menuitems.toppings.Cheese;
+import com.pluralsight.menuitems.toppings.Meat;
+import com.pluralsight.menuitems.toppings.RegularTopping;
+import com.pluralsight.menuitems.toppings.Sauce;
+
 import java.util.Scanner;
 
 public class UserInterface {

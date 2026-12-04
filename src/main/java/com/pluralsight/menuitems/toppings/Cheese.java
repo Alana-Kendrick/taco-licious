@@ -1,9 +1,9 @@
-package com.pluralsight;
+package com.pluralsight.menuitems.toppings;
 
 import java.math.BigDecimal;
 
-public class Meat extends PremiumTopping {
-    public Meat(String name, boolean extra, String size) {
+public class Cheese extends PremiumTopping {
+    public Cheese(String name, boolean extra, String size) {
         super(name, extra);
     }
 
@@ -11,21 +11,21 @@ public class Meat extends PremiumTopping {
     public BigDecimal getPrice(String size) {
         if (isExtra()) {
             if (size.equalsIgnoreCase("single")) {
-                return new BigDecimal("1.50");
+                return new BigDecimal("1.05");
             } else if (size.equalsIgnoreCase("3-taco")) {
-                return new BigDecimal("3.00");
+                return new BigDecimal("2.10");
             } else if (size.equalsIgnoreCase("burrito")) {
-                return new BigDecimal("4.50");
+                return new BigDecimal("3.15");
             } else {
                 return null;
             }
         } else {
             if (size.equalsIgnoreCase("single")) {
-                return new BigDecimal("1.00");
+                return new BigDecimal("0.75");
             } else if (size.equalsIgnoreCase("3-taco")) {
-                return new BigDecimal("2.00");
+                return new BigDecimal("1.50");
             } else if (size.equalsIgnoreCase("burrito")) {
-                return new BigDecimal("3.00");
+                return new BigDecimal("2.25");
             } else {
                 return null;
             }

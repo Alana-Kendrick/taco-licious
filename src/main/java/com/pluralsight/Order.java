@@ -1,5 +1,10 @@
 package com.pluralsight;
 
+import com.pluralsight.menuitems.ChipsAndSalsa;
+import com.pluralsight.menuitems.Drink;
+import com.pluralsight.menuitems.MenuItem;
+import com.pluralsight.menuitems.Taco;
+
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
