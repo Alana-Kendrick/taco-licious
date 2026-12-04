@@ -34,6 +34,13 @@ public class Order {
         return items.isEmpty();
     }
 
+    public String receiptString() {
+        for (MenuItem item : items) {
+            return item.toString();
+        }
+        return "";
+    }
+
     @Override
     public String toString() {
         System.out.println("Tacos");

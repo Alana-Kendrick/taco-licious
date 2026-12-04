@@ -147,6 +147,7 @@ public class UserInterface {
         System.out.println("0) Cancel");
 
         if (1 == scanner.nextInt()) {
+            scanner.nextLine();
             ReceiptWriter receipt = new ReceiptWriter();
             receipt.saveReceipt(order);
             System.out.println("Checkout complete!");

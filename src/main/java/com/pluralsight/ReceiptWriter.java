@@ -16,11 +16,11 @@ public class ReceiptWriter {
         String dateString = LocalDateTime.now().format(dateFormat);
         String path = "./receipts/" + dateString + ".txt";
 
-        System.out.println(path);
+        //System.out.println(order.toString());
 
         try {
             BufferedWriter writer = new BufferedWriter(new FileWriter(path));
-            writer.write(order.toString());
+            writer.write(order.receiptString());
             writer.write(String.valueOf(order.getTotal()));
 
             writer.close();
