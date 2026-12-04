@@ -22,8 +22,12 @@ having to take the extra time to calculate totals, keep track of order details, 
 
 ## User Stories
 
-- 
-- As a ..., I want ..., so that ...
+- As a customer, I want to be able to create a new order so that I may purchase menu items.
+- As a customer, I want to be able to build, check out, or cancel my order so that I can purchase exactly what I want.
+- As a customer, I want to be able to customize my taco in a variety of ways so that I can purchase exactly the kind of taco I want to eat
+- As a customer, I want to be able to add chips & salsa to my order so that I may enjoy them with my other selections (or on their own!)
+- As a customer, I want to be able to add a drink to my order so that I can check out all parts of my meal at once.
+- As a customer, I want to be able to check out so that I may review my choices, finalize my purchase, and eat my delicious food!
 
 ## Setup
 
