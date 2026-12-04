@@ -71,6 +71,7 @@ public class UserInterface {
                     }
                 }
                 case 0 -> System.out.println("Order Canceled.");
+                default -> System.out.println("Input error. Please try again!");
             }
         } while (input != 0);
 
@@ -118,6 +119,8 @@ public class UserInterface {
                     System.out.print("What sauce would you like to add? ");
                     taco.addTopping(new Sauce(scanner.nextLine()));
                     break;
+                default:
+                    System.out.println("Input error. Please try again!");
             }
         } while (input != 0);
 
@@ -145,13 +148,18 @@ public class UserInterface {
         System.out.printf("%n");
         System.out.println("1) Confirm");
         System.out.println("0) Cancel");
+        int input = scanner.nextInt();
+        scanner.nextLine();
 
-        if (1 == scanner.nextInt()) {
-            scanner.nextLine();
+        if (1 == input) {
             ReceiptWriter receipt = new ReceiptWriter();
             receipt.saveReceipt(order);
             System.out.println("Checkout complete!");
             System.out.println(" ");
+        } else if (0 == input) {
+            System.out.println("Order canceled.");
+        } else {
+            System.out.println("Error! Invalid input.");
         }
     }
 }
